@@ -6,4 +6,7 @@ puzzles/20??/??/*
 .aoc_token
 
 #Tools
+__pycache__
 .vscode
+.venv
+.zed

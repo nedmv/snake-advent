@@ -1,0 +1,10 @@
+[project]
+name = "snake-advent"
+version = "0.1.0"
+description = "Solutions for Advent Of Code, written in Python"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+    "pyyaml"
+]
