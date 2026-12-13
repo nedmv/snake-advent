@@ -105,7 +105,7 @@ def init_test_input(year: int, day: int, name: str = "test"):
         print(f"{path} is already initialized!")
     else:
         with open(path, "w") as f:
-            f.write("\n")
+            f.write("")
         print(f"Successfully initialized {path}")
 
 

@@ -1,3 +1,4 @@
+import traceback
 import os
 import yaml
 
@@ -72,4 +73,5 @@ def run(part1=None, part2=None, **kwargs):
                 print()
             except Exception as e:
                 print(f"Failed to process {target}, exception: {str(e)}")
+                print(traceback.format_exc())
     return total_tests - correct_answers

@@ -6,6 +6,9 @@ from math import isqrt, lcm, inf, prod
 from functools import cache
 from queue import PriorityQueue
 
+MOVES = (1, 0, -1, 0, 1)
+MOVES2 = ((1, 1), (1, 0), (1, -1), (0, 1), (0, -1), (-1, 1), (-1, 0), (-1, -1))
+
 def parse_map(data):
     return [[ch for ch in data[i]] for i in range(len(data))]
 
